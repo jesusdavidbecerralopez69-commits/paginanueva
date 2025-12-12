@@ -1,0 +1,215 @@
+
+body {
+    
+   font-family: 'Metal Mania', cursive;
+    color: #01060a; /* Color de texto base (azul marino oscuro) */
+    background-color: #696969; /* Fondo gris claro suave */
+    line-height: 1.6;
+    margin: 0; 
+    background-size: cover;
+    background-image: url(recursos.html/textura-transparente-rifle-automatico-sovietico-ak-47-sobre-fondo-rojo_464351-905.avif);
+    background-position: center;
+}
+
+/* --- Modelo de Caja y Estructura --- */
+
+
+h1 {
+    margin-bottom: 5px; 
+    font-size: 2.8em;
+}
+
+main {
+    width: 85%; /* Ligeramente más ancho */
+    margin: 30px auto; /* Centrado con más margen */
+}
+
+
+h2 {
+    color: #3498db; /* Azul vibrante */
+    border-bottom: 3px solid #696969; /* Borde inferior de acento (Amarillo/Naranja) */
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+
+
+body {
+    
+    color: #76bbff; 
+    line-height: 1.6;
+    margin: 0; 
+    
+
+    
+    /* 1. Imagen de Fondo: Asegúrate de tener 'fondo-armas.jpg' */
+    background-image: (url(recursos.html/textura-transparente-rifle-automatico-sovietico-ak-47-sobre-fondo-rojo_464351-905.avif));
+    /* 2. Propiedades de Fondo */
+    background-size: cover; /* Ajusta la imagen para cubrir todo el cuerpo */
+    background-attachment: fixed; /* Mantiene la imagen fija mientras el contenido se desplaza */
+    
+    /* 3. Color de Reserva y Opacidad (para legibilidad) */
+    /* Usamos un color con baja opacidad sobre la imagen de fondo */
+    background-color: rgba(95, 95, 95, 0.85); /* Gris claro semi-transparente */
+    background-blend-mode: overlay; /* Mezcla el color y la imagen */
+}
+
+/* --- Modelo de Caja y Estructura --- */
+
+header {
+    background-color: #222222; /* Rojo Ladrillo */
+    color: rgb(71, 71, 71);
+    padding: 30px; 
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(71, 71, 71, 0.2); /* Sombra más fuerte */
+}
+
+h1 {
+    margin-bottom: 5px; 
+    font-size: 2.8em;
+}
+
+main {
+    width: 85%; 
+    margin: 30px auto; 
+}
+
+/* Selector de Clase: Contenedor principal (Debe ser opaco para que el contenido se lea bien) */
+.contenedor {
+    background-color: rgba(68, 68, 68, 0.95); /* Blanco casi opaco (95%) */
+    padding: 40px;
+    border-radius: 10px; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); /* Sombra más dramática */
+}
+
+
+/* Selector de Clase: Tarjeta de Arma */
+.arma {
+    border: 1px solid #504f4f;
+    border-radius: 8px; 
+    padding: 20px; 
+    margin-bottom: 25px; 
+    background-color: rgb(90, 90, 90); /* Aseguramos que el contenido interno sea completamente blanco */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Sombra para elevar la tarjeta */
+    transition: transform 0.3s; /* Transición para un efecto básico de hover */
+   
+}
+
+/* Pseudoclase básica para interacción */
+.arma:hover {
+    transform: scale(1.02); /* La tarjeta crece ligeramente al pasar el ratón */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+}
+
+.arma h3 {
+    color: #2c3e50;
+    font-size: 1.5em;
+    border-left: 5px solid #585858; 
+    padding-left: 10px;
+    margin-top: 0;
+}
+
+p {
+    color: white;
+}
+.titulo{
+    color: white;
+}
+.titulo2{
+    color: white;
+}
+.parrafo{ overflow: auto;
+    color: white;
+}
+.parrafo2{
+    color: white;
+}
+.parrafo3{
+    color: white;
+}
+.AK47 { 
+
+
+    float: right; 
+    
+    
+    width: 300px; 
+    height: auto;
+    
+ 
+    margin: 10px 0 10px 20px; 
+    
+    
+    border-radius: 4px; 
+    border: 3px solid rgb(136, 136, 136); 
+}
+
+.arma {
+ 
+    overflow: auto; 
+    
+ 
+    border: 1px solid #6d6d6d;
+    border-radius: 8px; 
+    padding: 20px; 
+    margin-bottom: 25px; 
+ 
+}
+.M4{
+    float: right; 
+    
+    
+    width: 300px; 
+    height: auto;
+    
+ 
+    margin: 10px 0 10px 20px; 
+    
+    
+    border-radius: 4px; 
+    border: 3px solid rgb(133, 133, 133); 
+}
+
+.arma {
+ 
+    overflow: auto; 
+    
+ 
+    border: 1px solid rgb(119, 119, 119);
+    border-radius: 8px; 
+    padding: 20px; 
+    margin-bottom: 25px; 
+}
+.FN{
+       float: right; 
+    
+    
+    width: 300px; 
+    height: auto;
+    
+ 
+    margin: 10px 0 10px 20px; 
+    
+    
+    border-radius: 4px; 
+    border: 3px solid rgb(126, 126, 126); 
+}
+
+.arma {
+ 
+    overflow: auto; 
+    
+ 
+    border: 1px solid rgb(116, 116, 116);
+    border-radius: 8px; 
+    padding: 20px; 
+    margin-bottom: 25px; 
+
+}
+.titulo::before{
+    content: "▄︻デ══━一💥";
+}
+.titulo::after{
+    content: "💥━══デ︻▄"
+}
